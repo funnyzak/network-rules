@@ -48,7 +48,6 @@ DOMAIN-SUFFIX,deepwiki.com
 
 DOMAIN-SUFFIX,blackmagicdesign.com
 
-DOMAIN-SUFFIX,canva.cn
 DOMAIN-SUFFIX,cutout.pro
 DOMAIN-SUFFIX,halu.ca
 
@@ -130,7 +129,6 @@ DOMAIN-SUFFIX,nextchat.dev
 DOMAIN-SUFFIX,f.ffneo.com
 DOMAIN-SUFFIX,gpt.yycc.me
 
-DOMAIN-SUFFIX,vercel.app
 DOMAIN-SUFFIX,yahoo.com
 DOMAIN-SUFFIX,jitpack.io
 
@@ -197,14 +195,12 @@ DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,pypi.org
 DOMAIN-SUFFIX,files.pythonhosted.org
 DOMAIN-SUFFIX,python.org
-DOMAIN-SUFFIX,amazonaws.com
 DOMAIN-SUFFIX,userstyles.org
 DOMAIN-SUFFIX,figma.com
 DOMAIN-SUFFIX,jetbrains.com
 DOMAIN-SUFFIX,parallels.com
 DOMAIN-SUFFIX,krpano.com
 DOMAIN-SUFFIX,minhaskamal.github.io
-DOMAIN-SUFFIX,s3.amazonaws.com
 DOMAIN-SUFFIX,zendesk.com
 DOMAIN-SUFFIX,static.adguard.com
 DOMAIN-SUFFIX,desktop-release.notion-static.com
@@ -621,7 +617,6 @@ DOMAIN-SUFFIX,cachefly.net
 DOMAIN-SUFFIX,chromium.org
 DOMAIN-SUFFIX,cl.ly
 DOMAIN-SUFFIX,cloudflare.com
-DOMAIN-SUFFIX,cloudfront.net
 DOMAIN-SUFFIX,cloudmagic.com
 DOMAIN-SUFFIX,cmail19.com
 DOMAIN-SUFFIX,cnet.com

@@ -1,0 +1,6 @@
+payload:
+  - DOMAIN-SUFFIX,canva.cn
+  - DOMAIN-SUFFIX,azure.cn
+  - DOMAIN-SUFFIX,chinacloudapi.cn
+  - DOMAIN-SUFFIX,chinacloudapp.cn
+  - DOMAIN-SUFFIX,partner.microsoftonline.cn

@@ -3,19 +3,14 @@
 
 # >>> Consolidated Group: Direct <<<
 
-
 # >>> Source: CN.list
 PROCESS-NAME,PhDDNS.app,Direct
 
 # >>> Source: Special.list
 DOMAIN-SUFFIX,spotifycdn.net,Direct
 DOMAIN-SUFFIX,scdn.co,Direct
-DOMAIN-SUFFIX,akamaized.net,Direct
-DOMAIN-SUFFIX,cloudfront.net,Direct
-DOMAIN-SUFFIX,amazonaws.com,Direct
 DOMAIN,download.docker.com,Direct
 DOMAIN-SUFFIX,download.unity3d.com,Direct
-DOMAIN-SUFFIX,vercel.app,Direct
 
 # >>> Source: Teamviewer.list
 PROCESS-NAME,TeamViewer,Direct

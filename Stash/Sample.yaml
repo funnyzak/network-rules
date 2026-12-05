@@ -529,6 +529,8 @@ rules:
   # Apple OCSP
   - PROCESS-NAME,trustd,选择代理
   # Microsoft
+  - RULE-SET,CNDirect,DIRECT
+  # - RULE-SET,NotionDirectTrial,DIRECT
   - RULE-SET,microsoft@cn,DIRECT
   - RULE-SET,microsoft,选择代理
   - RULE-SET,xbox,选择代理
@@ -560,6 +562,16 @@ rules:
   - MATCH,默认
 
 rule-providers:
+  CNDirect:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Classical/CNDirect.yaml
+    interval: 86400
+#   NotionDirectTrial:
+#     type: http
+#     behavior: classical
+#     url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Classical/NotionDirectTrial.yaml
+#     interval: 86400
   netflix:
     behavior: domain
     interval: 86400

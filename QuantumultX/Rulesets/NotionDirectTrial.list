@@ -1,0 +1,12 @@
+host, notion.com, direct
+host, www.notion.com, direct
+host, app.notion.com, direct
+host, api.notion.com, direct
+host, notion.so, direct
+host, www.notion.so, direct
+host, api.notion.so, direct
+host, audioprocessor.app.notion.com, direct
+host-suffix, notion.site, direct
+host-suffix, notionusercontent.com, direct
+host, secure.notion-static.com, direct
+host, desktop-release.notion-static.com, direct
