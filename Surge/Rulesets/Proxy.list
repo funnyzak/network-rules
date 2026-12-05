@@ -189,8 +189,6 @@ DOMAIN-SUFFIX,surfshark.deals
 DOMAIN-SUFFIX,fengxing.jp
 
 DOMAIN-SUFFIX,notion.ai
-DOMAIN-SUFFIX,notion.com
-DOMAIN-SUFFIX,notion.so
 
 DOMAIN-SUFFIX,pypi.org
 DOMAIN-SUFFIX,files.pythonhosted.org
@@ -203,7 +201,6 @@ DOMAIN-SUFFIX,krpano.com
 DOMAIN-SUFFIX,minhaskamal.github.io
 DOMAIN-SUFFIX,zendesk.com
 DOMAIN-SUFFIX,static.adguard.com
-DOMAIN-SUFFIX,desktop-release.notion-static.com
 DOMAIN-SUFFIX,videofk.com
 DOMAIN-SUFFIX,app.quicktype.io
 DOMAIN-SUFFIX,temp-mail.org

@@ -192,8 +192,6 @@ DOMAIN-SUFFIX,surfshark.deals,Proxy
 DOMAIN-SUFFIX,fengxing.jp,Proxy
 
 DOMAIN-SUFFIX,notion.ai,Proxy
-DOMAIN-SUFFIX,notion.com,Proxy
-DOMAIN-SUFFIX,notion.so,Proxy
 
 DOMAIN-SUFFIX,pypi.org,Proxy
 DOMAIN-SUFFIX,files.pythonhosted.org,Proxy
@@ -206,7 +204,6 @@ DOMAIN-SUFFIX,krpano.com,Proxy
 DOMAIN-SUFFIX,minhaskamal.github.io,Proxy
 DOMAIN-SUFFIX,zendesk.com,Proxy
 DOMAIN-SUFFIX,static.adguard.com,Proxy
-DOMAIN-SUFFIX,desktop-release.notion-static.com,Proxy
 DOMAIN-SUFFIX,videofk.com,Proxy
 DOMAIN-SUFFIX,app.quicktype.io,Proxy
 DOMAIN-SUFFIX,temp-mail.org,Proxy

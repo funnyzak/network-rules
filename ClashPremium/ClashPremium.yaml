@@ -520,7 +520,6 @@ rules:
   - RULE-SET,Gemini,PROXY
   - RULE-SET,Google,Google
   - RULE-SET,CNDirect,DIRECT
-  # - RULE-SET,NotionDirectTrial,DIRECT
   - RULE-SET,Microsoft,Microsoft
   - RULE-SET,Netflix,Netflix 
   - RULE-SET,Speedtest,Speedtest
@@ -560,12 +559,6 @@ rule-providers:
     url: https://raw.githubusercontent.com/funnyzak/network-rules/main/ClashPremium/Rulesets/CNDirect.yaml
     path: ./ruleset/classical/CNDirect.yaml
     interval: 86400
-#   NotionDirectTrial:
-#     type: http
-#     behavior: classical
-#     url: https://raw.githubusercontent.com/funnyzak/network-rules/main/ClashPremium/Rulesets/NotionDirectTrial.yaml
-#     path: ./ruleset/classical/NotionDirectTrial.yaml
-#     interval: 86400
   AdBlock:
     type: http
     behavior: classical
