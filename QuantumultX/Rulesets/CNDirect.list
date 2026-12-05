@@ -1,0 +1,10 @@
+host-suffix, canva.cn, direct
+host-suffix, azure.cn, direct
+host-suffix, chinacloudapi.cn, direct
+host-suffix, chinacloudapp.cn, direct
+host-suffix, partner.microsoftonline.cn, direct
+host-suffix, notion.com, direct
+host-suffix, notion.so, direct
+host-suffix, notionusercontent.com, direct
+host, secure.notion-static.com, direct
+host, desktop-release.notion-static.com, direct

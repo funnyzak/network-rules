@@ -2,6 +2,12 @@
 
 Rules and Scripts For Surge 、 QuantumultX 、Clash、Loon、Stash.
 
+## 国内直连
+
+- `CNDirect` 收录适合从大陆直连的域名，例如 Canva 可画中国版、中国区 Azure，以及 Notion 的应用和附件域名。Stash 继续使用原有 `microsoft@cn`，不重复加入微软规则。DNS、拦截和最终兜底策略不变。
+- 公用存储、托管和 CDN（Amazon S3、CloudFront、Vercel、Akamai）不再通过通用清单强制走某一路；保留服务专用规则，其他请求按现有 GeoIP 或最终策略走。Docker 下载、登录和拉取镜像不视为同一路径。
+- 发布前建议在两种大陆线路上同时检查客户端命中规则和实际操作：可画登录和打开设计、Notion 登录/编辑/附件/桌面更新、Docker 下载和镜像拉取，并复查各客户端的正常代理与兜底行为。Notion 的 [官方域名清单](https://www.notion.com/help/allowlist-ip) 不代表大陆线路可达。
+
 ## Mirror
 
 - [https://fastly.jsdelivr.net](https://fastly.jsdelivr.net/gh/funnyzak/network-rules@main/)

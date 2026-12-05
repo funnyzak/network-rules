@@ -51,7 +51,6 @@ DOMAIN-SUFFIX,deepwiki.com,Proxy
 
 DOMAIN-SUFFIX,blackmagicdesign.com,Proxy
 
-DOMAIN-SUFFIX,canva.cn,Proxy
 DOMAIN-SUFFIX,cutout.pro,Proxy
 DOMAIN-SUFFIX,halu.ca,Proxy
 
@@ -133,7 +132,6 @@ DOMAIN-SUFFIX,nextchat.dev,Proxy
 DOMAIN-SUFFIX,f.ffneo.com,Proxy
 DOMAIN-SUFFIX,gpt.yycc.me,Proxy
 
-DOMAIN-SUFFIX,vercel.app,Proxy
 DOMAIN-SUFFIX,yahoo.com,Proxy
 DOMAIN-SUFFIX,jitpack.io,Proxy
 
@@ -194,23 +192,18 @@ DOMAIN-SUFFIX,surfshark.deals,Proxy
 DOMAIN-SUFFIX,fengxing.jp,Proxy
 
 DOMAIN-SUFFIX,notion.ai,Proxy
-DOMAIN-SUFFIX,notion.com,Proxy
-DOMAIN-SUFFIX,notion.so,Proxy
 
 DOMAIN-SUFFIX,pypi.org,Proxy
 DOMAIN-SUFFIX,files.pythonhosted.org,Proxy
 DOMAIN-SUFFIX,python.org,Proxy
-DOMAIN-SUFFIX,amazonaws.com,Proxy
 DOMAIN-SUFFIX,userstyles.org,Proxy
 DOMAIN-SUFFIX,figma.com,Proxy
 DOMAIN-SUFFIX,jetbrains.com,Proxy
 DOMAIN-SUFFIX,parallels.com,Proxy
 DOMAIN-SUFFIX,krpano.com,Proxy
 DOMAIN-SUFFIX,minhaskamal.github.io,Proxy
-DOMAIN-SUFFIX,s3.amazonaws.com,Proxy
 DOMAIN-SUFFIX,zendesk.com,Proxy
 DOMAIN-SUFFIX,static.adguard.com,Proxy
-DOMAIN-SUFFIX,desktop-release.notion-static.com,Proxy
 DOMAIN-SUFFIX,videofk.com,Proxy
 DOMAIN-SUFFIX,app.quicktype.io,Proxy
 DOMAIN-SUFFIX,temp-mail.org,Proxy
@@ -624,7 +617,6 @@ DOMAIN-SUFFIX,cachefly.net,Proxy
 DOMAIN-SUFFIX,chromium.org,Proxy
 DOMAIN-SUFFIX,cl.ly,Proxy
 DOMAIN-SUFFIX,cloudflare.com,Proxy
-DOMAIN-SUFFIX,cloudfront.net,Proxy
 DOMAIN-SUFFIX,cloudmagic.com,Proxy
 DOMAIN-SUFFIX,cmail19.com,Proxy
 DOMAIN-SUFFIX,cnet.com,Proxy

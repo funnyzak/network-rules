@@ -1,0 +1,7 @@
+payload:
+  - DOMAIN-SUFFIX,canva.cn
+  - DOMAIN-SUFFIX,notion.com
+  - DOMAIN-SUFFIX,notion.so
+  - DOMAIN-SUFFIX,notionusercontent.com
+  - DOMAIN,secure.notion-static.com
+  - DOMAIN,desktop-release.notion-static.com

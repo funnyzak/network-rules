@@ -48,7 +48,6 @@ payload:
 
   - DOMAIN-SUFFIX,blackmagicdesign.com
 
-  - DOMAIN-SUFFIX,canva.cn
   - DOMAIN-SUFFIX,cutout.pro
   - DOMAIN-SUFFIX,halu.ca
 
@@ -69,7 +68,6 @@ payload:
   - DOMAIN-KEYWORD,duolingo
   - DOMAIN-KEYWORD,v2ex
   - DOMAIN-SUFFIX,vitejs.dev
-  - DOMAIN-SUFFIX,vercel.app
 
   - DOMAIN-SUFFIX,wps.com
   
@@ -466,7 +464,6 @@ payload:
   - DOMAIN-SUFFIX,camfrog.com
   - DOMAIN-SUFFIX,cfos.de
   - DOMAIN-SUFFIX,citypopulation.de
-  - DOMAIN-SUFFIX,cloudfront.net
   - DOMAIN-SUFFIX,ctitv.com.tw
   - DOMAIN-SUFFIX,cuhk.edu.hk
   - DOMAIN-SUFFIX,cusu.hk
@@ -493,7 +490,6 @@ payload:
   - DOMAIN-SUFFIX,now.im
   - DOMAIN-SUFFIX,nowe.com
   - DOMAIN-SUFFIX,redditlist.com
-  - DOMAIN-SUFFIX,s3.amazonaws.com
   - DOMAIN-SUFFIX,signal.org
   - DOMAIN-SUFFIX,smartmailcloud.com
   - DOMAIN-SUFFIX,sparknotes.com
@@ -641,12 +637,9 @@ payload:
   - DOMAIN-SUFFIX,surfshark.deals
   - DOMAIN-SUFFIX,fengxing.jp
   - DOMAIN-SUFFIX,notion.ai
-  - DOMAIN-SUFFIX,notion.com
-  - DOMAIN-SUFFIX,notion.so
   - DOMAIN-SUFFIX,pypi.org
   - DOMAIN-SUFFIX,files.pythonhosted.org
   - DOMAIN-SUFFIX,python.org
-  - DOMAIN-SUFFIX,amazonaws.com
   - DOMAIN-SUFFIX,userstyles.org
   - DOMAIN-SUFFIX,figma.com
   - DOMAIN-SUFFIX,jetbrains.com
@@ -655,7 +648,6 @@ payload:
   - DOMAIN-SUFFIX,minhaskamal.github.io
   - DOMAIN-SUFFIX,zendesk.com
   - DOMAIN-SUFFIX,static.adguard.com
-  - DOMAIN-SUFFIX,desktop-release.notion-static.com
   - DOMAIN-SUFFIX,videofk.com
   - DOMAIN-SUFFIX,app.quicktype.io
   - DOMAIN-SUFFIX,temp-mail.org

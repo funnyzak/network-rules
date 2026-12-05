@@ -519,6 +519,7 @@ rules:
   - RULE-SET,Special,PROXY
   - RULE-SET,Gemini,PROXY
   - RULE-SET,Google,Google
+  - RULE-SET,CNDirect,DIRECT
   - RULE-SET,Microsoft,Microsoft
   - RULE-SET,Netflix,Netflix 
   - RULE-SET,Speedtest,Speedtest
@@ -552,6 +553,12 @@ rules:
   - MATCH,默认
 
 rule-providers:
+  CNDirect:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/ClashPremium/Rulesets/CNDirect.yaml
+    path: ./ruleset/classical/CNDirect.yaml
+    interval: 86400
   AdBlock:
     type: http
     behavior: classical
