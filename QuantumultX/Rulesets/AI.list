@@ -4,7 +4,6 @@
 # >> Meta AI
 DOMAIN-SUFFIX,meta.ai,AI
 DOMAIN-SUFFIX,meta.com,AI
-DOMAIN,llama.meta.com,AI
 
 DOMAIN-SUFFIX,youware.com,AI
 DOMAIN-SUFFIX,bria.ai,AI
@@ -44,20 +43,19 @@ DOMAIN,cdn.openaimerge.com,AI
 DOMAIN,cdn.workos.com,AI
 DOMAIN,challenges.cloudflare.com,AI
 DOMAIN,forwarder.workos.com,AI
+DOMAIN,frontend-apps-multi-region.workos.com,AI
 DOMAIN,humb.apple.com,AI
 DOMAIN,images.workoscdn.com,AI
 DOMAIN,rum.browser-intake-datadoghq.com,AI
 DOMAIN,setup.workos.com,AI
 DOMAIN,workos.imgix.net,AI
 DOMAIN,chat.openai.com.cdn.cloudflare.net,AI
-DOMAIN,openaiapi-site.azureedge.net,AI
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,AI
 DOMAIN,openaicomproductionae4b.blob.core.windows.net,AI
 DOMAIN,production-openaicom-storage.azureedge.net,AI
 DOMAIN-SUFFIX,sentry.io,AI
 DOMAIN-SUFFIX,identrust.com,AI
 DOMAIN-SUFFIX,auth0.com,AI
-DOMAIN,o33249.ingest.sentry.io,AI
 
 # ChatGPT Voice (https://openai.com/chatgpt-voice.json, 2026-03-26)
 IP-CIDR,102.37.57.54/32,AI,no-resolve
@@ -153,12 +151,8 @@ DOMAIN-SUFFIX,jasper.ai,AI
 DOMAIN-SUFFIX,openart.ai,AI
 
 # >> GitHub Copilot
-DOMAIN,github.com,AI
-DOMAIN,github.githubassets.com,AI
-DOMAIN,avatars.githubusercontent.com,AI
-DOMAIN,api.github.com,AI
-DOMAIN,collector.github.com,AI
 DOMAIN,copilot-telemetry.githubusercontent.com,AI
+DOMAIN,copilot-proxy.githubusercontent.com,AI
 DOMAIN,default.exp-tas.com,AI
 DOMAIN,origin-tracker.githubusercontent.com,AI
 DOMAIN-SUFFIX,githubcopilot.com,AI

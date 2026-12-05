@@ -63,7 +63,6 @@ host-suffix, bing135.com, Microsoft
 host-suffix, bing4.com, Microsoft
 host-suffix, bingads.com, Microsoft
 host-suffix, bingagencyawards.com, Microsoft
-host-suffix, bingapis.com, Microsoft
 host-suffix, bingapistatistics.com, Microsoft
 host-suffix, binginternal.com, Microsoft
 host-suffix, bingit.net, Microsoft
@@ -261,7 +260,6 @@ host-suffix, msidentity.com, Microsoft
 host-suffix, msignitechina.com, Microsoft
 host-suffix, msinnovationchallenge.com, Microsoft
 host-suffix, msn.cn, Microsoft
-host-suffix, msn.com, Microsoft
 host-suffix, msnkids.com, Microsoft
 host-suffix, msnmaps.com, Microsoft
 host-suffix, msocdn.com, Microsoft
@@ -432,15 +430,8 @@ DOMAIN,smtp-mail.outlook.com, Microsoft
 DOMAIN,smtp.office365.com, Microsoft
 
 # NAME: OneDrive, Microsoft
-host-suffix, livefilestore.com, Microsoft
 host-suffix, oneclient.sfx.ms, Microsoft
 host-suffix, photos.live.com, Microsoft
-host-suffix, sharepoint.com, Microsoft
-host-suffix, sharepointonline.com, Microsoft
-host-suffix, spoprod-a.akamaihd.net, Microsoft
 host-suffix, storage.live.com, Microsoft
 host-suffix, storage.msn.com, Microsoft
-domain-keyword,1drv, Microsoft
-domain-keyword,onedrive, Microsoft
-domain-keyword,skydrive, Microsoft
 

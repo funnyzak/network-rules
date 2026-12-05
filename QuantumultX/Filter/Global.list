@@ -25,7 +25,6 @@ DOMAIN-SUFFIX,keycdn.com,PROXY
 DOMAIN-SUFFIX,vscode.dev,PROXY
 DOMAIN-SUFFIX,reactnative.dev,PROXY
 DOMAIN-SUFFIX,evernote.com,PROXY
-DOMAIN-SUFFIX,notion.site,PROXY
 DOMAIN-SUFFIX,amzn.to,PROXY
 DOMAIN-SUFFIX,expo.dev,PROXY
 DOMAIN-SUFFIX,adguard.com,PROXY
@@ -190,7 +189,6 @@ DOMAIN-SUFFIX,turbobit.net,PROXY
 DOMAIN-SUFFIX,tutanota.com,PROXY
 DOMAIN-SUFFIX,urbandictionary.com,PROXY
 DOMAIN-SUFFIX,ustream.tv,PROXY
-DOMAIN-SUFFIX,v2ex.com,PROXY
 DOMAIN-SUFFIX,venturebeat.com,PROXY
 DOMAIN-SUFFIX,viber.com,PROXY
 DOMAIN-SUFFIX,vimeo.com,PROXY
@@ -325,8 +323,6 @@ DOMAIN-SUFFIX,sushi.com,PROXY
 DOMAIN-SUFFIX,uniswap.org,PROXY
 DOMAIN-SUFFIX,zb.com,PROXY
 # > Discord
-DOMAIN-SUFFIX,discord.com,PROXY
-DOMAIN-SUFFIX,discordapp.com,PROXY
 DOMAIN-SUFFIX,discordapp.net,PROXY
 # > Dropbox
 DOMAIN-SUFFIX,dropbox.com,PROXY

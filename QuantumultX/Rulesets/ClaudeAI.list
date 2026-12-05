@@ -26,7 +26,6 @@ DOMAIN-SUFFIX,modelcontextprotocol.org,ClaudeAI
 IP-CIDR,160.79.104.0/21,ClaudeAI,no-resolve
 IP-CIDR6,2607:6bc0::/48,ClaudeAI,no-resolve
 # Third-Party
-DOMAIN,cdn.growthbook.io,ClaudeAI
 DOMAIN,cdn.usefathom.com,ClaudeAI
 DOMAIN,servd-anthropic-website.b-cdn.net,ClaudeAI
 DOMAIN,storage.googleapis.com,ClaudeAI

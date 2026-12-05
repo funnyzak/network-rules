@@ -22,7 +22,6 @@ DOMAIN-SUFFIX,download.unity3d.com,DIRECT
 DOMAIN-SUFFIX,pypi.org,PROXY
 DOMAIN-SUFFIX,files.pythonhosted.org,PROXY
 DOMAIN-SUFFIX,python.org,PROXY
-DOMAIN-SUFFIX,amazonaws.com,PROXY
 DOMAIN-SUFFIX,userstyles.org,PROXY
 DOMAIN-SUFFIX,figma.com,PROXY
 DOMAIN-SUFFIX,jetbrains.com,PROXY

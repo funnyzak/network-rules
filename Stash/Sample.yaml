@@ -563,72 +563,72 @@ rule-providers:
   netflix:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/netflix.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/netflix.yaml
   disney:
     behavior: domain
     interval: 86400
     type: http
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/disney.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/disney.yaml
   spotify:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/Spotify.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/Spotify.yaml
   speedtest:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/speedtest.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/speedtest.yaml
   github:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/github.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/github.yaml
   telegram:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/telegram.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/telegram.yaml
   youtube:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/youtube.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/youtube.yaml
   google:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/google.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/google.yaml
   twitter:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/twitter.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/twitter.yaml
   instagram:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/instagram.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/instagram.yaml
   facebook:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/facebook.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/facebook.yaml
   steam:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/steam.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/steam.yaml
   steam@cn:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/steam@cn.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/steam@cn.yaml
   microsoft:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/microsoft.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/microsoft.yaml
   microsoft@cn:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/microsoft@cn.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/microsoft@cn.yaml
   xbox:
     behavior: domain
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/Domain/xbox.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/Domain/xbox.yaml
   outside:
     behavior: domain-text
     interval: 86400
-    url: https://rules.vercel.app/Stash/Rulesets/DomainText/outside.yaml
+    url: https://raw.githubusercontent.com/funnyzak/network-rules/main/Stash/Rulesets/DomainText/outside.yaml
 
 # HTTP 引擎相关
 http:

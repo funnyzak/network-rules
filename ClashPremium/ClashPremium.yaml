@@ -508,13 +508,16 @@ proxy-groups:
 # no-resolve is an additional option for GEOIP, IP-CIDR, or IP-CIDR6 rules. Append ,no-resolve to these rules to enable. Clash by default translates the domain names to IP addresses when encountering IP rules. Clash skips the IP rules with this option enabled when encountering packets that have an FQDN target.
 rules:
   - RULE-SET,AdBlock,REJECT
-  - RULE-SET,Proxy,PROXY
+  - RULE-SET,iCloud,iCloud
   - RULE-SET,Apple,Apple
   - RULE-SET,Adobe,Adobe
+  - RULE-SET,YouTube,YouTube
   - RULE-SET,Facebook,Facebook 
   - RULE-SET,Instagram,Instagram
+  - RULE-SET,Copilot,PROXY
   - RULE-SET,GitHub,GitHub
   - RULE-SET,Special,PROXY
+  - RULE-SET,Gemini,PROXY
   - RULE-SET,Google,Google
   - RULE-SET,Microsoft,Microsoft
   - RULE-SET,Netflix,Netflix 
@@ -522,14 +525,11 @@ rules:
   - RULE-SET,Spotify,Spotify
   - RULE-SET,Telegram,Telegram 
   - RULE-SET,Twitter,Twitter 
-  - RULE-SET,YouTube,YouTube 
   - RULE-SET,PayPal,PayPal
   - RULE-SET,Pornhub,Pornhub
   - RULE-SET,Discord,Discord
   - RULE-SET,ClaudeAI,PROXY
   - RULE-SET,OpenAI,PROXY
-  - RULE-SET,Gemini,PROXY
-  - RULE-SET,Copilot,PROXY
   - RULE-SET,xAI,PROXY
   - RULE-SET,Perplexity,PROXY
   - RULE-SET,Cursor,PROXY
@@ -539,8 +539,8 @@ rules:
   - RULE-SET,Slack,PROXY
   - RULE-SET,Crypto,PROXY
   - RULE-SET,Line,PROXY
+  - RULE-SET,Proxy,PROXY
   - RULE-SET,Cncidr,DIRECT
-  - RULE-SET,iCloud,iCloud
 
   - DOMAIN-KEYWORD,google,PROXY
   - DOMAIN,ad.com,REJECT
@@ -794,7 +794,7 @@ rule-providers:
     interval: 86400
   Cncidr:
     type: http
-    behavior: domain
+    behavior: ipcidr
     url: https://raw.githubusercontent.com/funnyzak/network-rules/main/ClashPremium/Domain/Cncidr.txt
     path: ./ruleset/domain/Cncidr.txt
     interval: 86400

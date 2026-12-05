@@ -48,6 +48,7 @@ DOMAIN,cdn.openaimerge.com
 DOMAIN,cdn.workos.com
 DOMAIN,challenges.cloudflare.com
 DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
 DOMAIN,humb.apple.com
 DOMAIN,images.workoscdn.com
 DOMAIN,openai-api.arkoselabs.com
@@ -59,7 +60,6 @@ DOMAIN,setup.workos.com
 DOMAIN,static.cloudflareinsights.com
 DOMAIN,workos.imgix.net
 DOMAIN,chat.openai.com.cdn.cloudflare.net
-DOMAIN,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,api.statsig.com
 DOMAIN-SUFFIX,auth0.com
