@@ -18,4 +18,3 @@ payload:
   - IP-CIDR,35.186.224.47/32
 
   # >>> Synced from Surge ruleset >>>
-  - USER-AGENT,*Spotify*

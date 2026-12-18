@@ -922,5 +922,4 @@ payload:
   - DOMAIN-SUFFIX,ying.com
   - DOMAIN-SUFFIX,yoyo.org
   - DOMAIN-SUFFIX,ytimg.com
-  - USER-AGENT,Roam*
   - DOMAIN,updates.insomnia.rest
